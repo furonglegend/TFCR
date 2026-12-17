@@ -1,0 +1,128 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.31it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.42it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.52it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.63it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.55it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 144,
+  "tag": "probe_cors_sym",
+  "bank": "data/banks/dev_sym_all.jsonl",
+  "accuracy": 49.31,
+  "parse_rate": 100.0,
+  "responsive": [
+    67.36,
+    144
+  ],
+  "correct_change": [
+    16.67,
+    144
+  ],
+  "truncated": 0.0,
+  "row_acc": 64.83,
+  "trace_acc": 24.31,
+  "by_family": {
+    "1399_B. Gifts Fixing": {
+      "n": 24,
+      "acc": 87.5,
+      "responsive": [
+        12.5,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "632_A. Grandma Laura and Apples": {
+      "n": 24,
+      "acc": 12.5,
+      "responsive": [
+        100.0,
+        24
+      ],
+      "correct_change": [
+        12.5,
+        24
+      ],
+      "parse": 100.0
+    },
+    "1234_B2. Social Network (hard version)": {
+      "n": 24,
+      "acc": 87.5,
+      "responsive": [
+        100.0,
+        24
+      ],
+      "correct_change": [
+        87.5,
+        24
+      ],
+      "parse": 100.0
+    },
+    "ss_Subset Sum": {
+      "n": 24,
+      "acc": 41.67,
+      "responsive": [
+        58.33,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "sp_Shortest Path": {
+      "n": 24,
+      "acc": 50.0,
+      "responsive": [
+        50.0,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "ed_Edit Distance": {
+      "n": 24,
+      "acc": 16.67,
+      "responsive": [
+        83.33,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    }
+  },
+  "by_edit_type": {
+    "perm": {
+      "n": 24,
+      "acc": 41.67
+    },
+    "perm_shift": {
+      "n": 24,
+      "acc": 87.5
+    },
+    "relabel": {
+      "n": 24,
+      "acc": 50.0
+    },
+    "rename": {
+      "n": 24,
+      "acc": 87.5
+    },
+    "reverse": {
+      "n": 24,
+      "acc": 16.67
+    },
+    "scale": {
+      "n": 24,
+      "acc": 12.5
+    }
+  },
+  "seconds": 182.5
+}

@@ -1,0 +1,62 @@
+{
+  "L": {
+    "n": 96,
+    "correct": 1,
+    "parsed": 96,
+    "consistent": 2,
+    "consistent_and_correct": 1,
+    "one_slip": 31,
+    "multi_slip": 19,
+    "price_ratio_broken": 90
+  },
+  "canonical": {
+    "n": 96,
+    "correct": 5,
+    "parsed": 96,
+    "consistent": 5,
+    "consistent_and_correct": 5,
+    "one_slip": 27,
+    "multi_slip": 7,
+    "price_ratio_broken": 86
+  },
+  "sym": {
+    "n": 96,
+    "correct": 5,
+    "parsed": 96,
+    "consistent": 5,
+    "consistent_and_correct": 5,
+    "one_slip": 32,
+    "multi_slip": 4,
+    "price_ratio_broken": 88
+  },
+  "cf": {
+    "n": 96,
+    "correct": 2,
+    "parsed": 96,
+    "consistent": 2,
+    "consistent_and_correct": 2,
+    "one_slip": 24,
+    "multi_slip": 3,
+    "price_ratio_broken": 89
+  },
+  "cors": {
+    "n": 96,
+    "correct": 5,
+    "parsed": 96,
+    "consistent": 5,
+    "consistent_and_correct": 5,
+    "one_slip": 20,
+    "multi_slip": 3,
+    "price_ratio_broken": 88
+  },
+  "trace": {
+    "n": 96,
+    "correct": 6,
+    "parsed": 96,
+    "consistent": 6,
+    "consistent_and_correct": 6,
+    "one_slip": 20,
+    "multi_slip": 7,
+    "price_ratio_broken": 87
+  }
+}

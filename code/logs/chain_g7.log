@@ -1,0 +1,9 @@
+[17:40] gpu7 train sc_canonical_b600_s29
+[18:19] gpu7 done sc_canonical_b600_s29
+[18:19] gpu7 train sc_canonical_b2400_s29
+[19:34] gpu7 done sc_canonical_b2400_s29
+[19:34] gpu7 train sc_cors_b600_s29
+[20:14] gpu7 done sc_cors_b600_s29
+[20:14] gpu7 train sc_cors_b2400_s29
+[21:29] gpu7 done sc_cors_b2400_s29
+[21:29] CHAIN_DONE gpu7

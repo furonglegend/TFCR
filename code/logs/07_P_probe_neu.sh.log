@@ -1,0 +1,128 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.84it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.96it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.02it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.08it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 144,
+  "tag": "probe_cors_neu",
+  "bank": "data/banks/dev_neu_all.jsonl",
+  "accuracy": 49.31,
+  "parse_rate": 100.0,
+  "responsive": [
+    50.69,
+    144
+  ],
+  "correct_change": [
+    0.0,
+    144
+  ],
+  "truncated": 0.0,
+  "row_acc": 63.21,
+  "trace_acc": 22.22,
+  "by_family": {
+    "1399_B. Gifts Fixing": {
+      "n": 24,
+      "acc": 91.67,
+      "responsive": [
+        8.33,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "632_A. Grandma Laura and Apples": {
+      "n": 24,
+      "acc": 0.0,
+      "responsive": [
+        100.0,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "1234_B2. Social Network (hard version)": {
+      "n": 24,
+      "acc": 75.0,
+      "responsive": [
+        25.0,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "ss_Subset Sum": {
+      "n": 24,
+      "acc": 54.17,
+      "responsive": [
+        45.83,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "sp_Shortest Path": {
+      "n": 24,
+      "acc": 50.0,
+      "responsive": [
+        50.0,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    },
+    "ed_Edit Distance": {
+      "n": 24,
+      "acc": 25.0,
+      "responsive": [
+        75.0,
+        24
+      ],
+      "correct_change": [
+        0.0,
+        24
+      ],
+      "parse": 100.0
+    }
+  },
+  "by_edit_type": {
+    "append_oversize": {
+      "n": 24,
+      "acc": 54.17
+    },
+    "excess_preserving": {
+      "n": 24,
+      "acc": 91.67
+    },
+    "parallel_edge": {
+      "n": 24,
+      "acc": 50.0
+    },
+    "resident_append": {
+      "n": 24,
+      "acc": 75.0
+    },
+    "scale": {
+      "n": 24,
+      "acc": 0.0
+    },
+    "substitute_preserving": {
+      "n": 24,
+      "acc": 25.0
+    }
+  },
+  "seconds": 188.7
+}

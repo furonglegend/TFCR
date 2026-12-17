@@ -1,0 +1,4 @@
+usage: eval_bank.py [-h] [--adapter ADAPTER] --bank BANK --out OUT
+                    [--batch BATCH] [--max-new MAX_NEW] [--limit LIMIT]
+                    [--tag TAG]
+eval_bank.py: error: unrecognized arguments: --family 632_A. Grandma Laura and Apples --text-chars 6000

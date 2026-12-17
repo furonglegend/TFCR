@@ -1,0 +1,43 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.93it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.86it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.92it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.07it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.01it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 96,
+  "tag": "apples_canonical",
+  "bank": "data/banks/dev_legacy.jsonl",
+  "accuracy": 5.21,
+  "parse_rate": 100.0,
+  "responsive": [
+    0.0,
+    0
+  ],
+  "correct_change": [
+    0.0,
+    0
+  ],
+  "truncated": 0.0,
+  "row_acc": 45.39,
+  "trace_acc": 5.21,
+  "by_family": {
+    "632_A. Grandma Laura and Apples": {
+      "n": 96,
+      "acc": 5.21,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 100.0
+    }
+  },
+  "by_edit_type": {
+    "buyer_flip": {
+      "n": 96,
+      "acc": 5.21
+    }
+  },
+  "seconds": 194.1
+}

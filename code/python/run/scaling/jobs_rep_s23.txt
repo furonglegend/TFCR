@@ -1,0 +1,2 @@
+sc_canrep_b1200_s23|canrep|23|1200000
+sc_canrep_b2400_s23|canrep|23|2400000

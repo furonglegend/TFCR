@@ -1,0 +1,26 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.82it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.90it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.96it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.07it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.01it/s]
+pool=/97/fr/tracealloc/data/pools/cors.jsonl records=1088 trainable=40370176
+epochs=1.557 budget_tokens=224843
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+step 5 loss 0.0643 elapsed 21s
+step 10 loss 0.1536 elapsed 40s
+step 15 loss 0.0826 elapsed 60s
+step 20 loss 0.0514 elapsed 79s
+step 25 loss 0.0229 elapsed 101s
+step 30 loss 0.0242 elapsed 120s
+step 35 loss 0.0137 elapsed 140s
+step 40 loss 0.8282 elapsed 158s
+step 45 loss 0.1183 elapsed 178s
+step 50 loss 0.0394 elapsed 198s
+step 55 loss 0.0244 elapsed 217s
+step 60 loss 0.5265 elapsed 237s
+step 65 loss 0.0120 elapsed 258s
+step 70 loss 0.1600 elapsed 278s
+step 75 loss 0.0103 elapsed 297s
+step 80 loss 0.0248 elapsed 317s
+step 85 loss 0.0279 elapsed 336s
+step 90 loss 0.0590 elapsed 356s
+step 95 loss 0.0952 elapsed 377s
+step 100 loss 0.0513 elapsed 398s
+saved /98/fr_orbit_x_v2/tracealloc_runs/trV_cors_s17 steps=103 seconds=415

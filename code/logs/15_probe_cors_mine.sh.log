@@ -1,0 +1,108 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.80it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.93it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.99it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.14it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.06it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 720,
+  "tag": "gP_cors_mine",
+  "bank": "data/mining/bank.jsonl",
+  "accuracy": 38.19,
+  "parse_rate": 98.75,
+  "responsive": [
+    0.0,
+    0
+  ],
+  "correct_change": [
+    0.0,
+    0
+  ],
+  "truncated": 5.56,
+  "row_acc": 43.39,
+  "trace_acc": 16.32,
+  "by_family": {
+    "1399_B. Gifts Fixing": {
+      "n": 120,
+      "acc": 26.67,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 99.17
+    },
+    "632_A. Grandma Laura and Apples": {
+      "n": 120,
+      "acc": 5.0,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 100.0
+    },
+    "1234_B2. Social Network (hard version)": {
+      "n": 120,
+      "acc": 55.0,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 93.33
+    },
+    "ss_Subset Sum": {
+      "n": 120,
+      "acc": 60.0,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 100.0
+    },
+    "sp_Shortest Path": {
+      "n": 120,
+      "acc": 63.33,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 100.0
+    },
+    "ed_Edit Distance": {
+      "n": 120,
+      "acc": 19.17,
+      "responsive": [
+        0.0,
+        0
+      ],
+      "correct_change": [
+        0.0,
+        0
+      ],
+      "parse": 100.0
+    }
+  },
+  "by_edit_type": {
+    "null": {
+      "n": 720,
+      "acc": 38.19
+    }
+  },
+  "seconds": 1120.5
+}

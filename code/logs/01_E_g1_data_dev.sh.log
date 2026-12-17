@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.79it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.87it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.94it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.96it/s]
+Traceback (most recent call last):
+  File "/home/fr/scaler-aij/research_next_20261201_staging/training_deps/peft/config.py", line 317, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/home/fr/scaler-aij/research_next_20261201_staging/training_deps/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/fr/scaler-aij/research_next_20261201_staging/training_deps/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/98/fr_orbit_x_v2/arms/data_s17/adapter'. Use `repo_type` argument if needed.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/97/fr/tracealloc/python/eval/eval_bank.py", line 131, in <module>
+    main()
+  File "/97/fr/tracealloc/python/eval/eval_bank.py", line 70, in main
+    model = PeftModel.from_pretrained(model, args.adapter)
+  File "/home/fr/scaler-aij/research_next_20261201_staging/training_deps/peft/peft_model.py", line 459, in from_pretrained
+    config = PEFT_TYPE_TO_CONFIG_MAPPING[PeftConfig._get_peft_type(model_id, **hf_kwargs)].from_pretrained(
+  File "/home/fr/scaler-aij/research_next_20261201_staging/training_deps/peft/config.py", line 323, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at '/98/fr_orbit_x_v2/arms/data_s17/adapter'

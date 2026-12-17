@@ -1,0 +1,81 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.34it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.44it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.66it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.58it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 108,
+  "tag": "trW_cf_s29_new",
+  "bank": "data/banks/dev_new.jsonl",
+  "accuracy": 58.33,
+  "parse_rate": 100.0,
+  "responsive": [
+    89.81,
+    108
+  ],
+  "correct_change": [
+    58.33,
+    108
+  ],
+  "truncated": 0.0,
+  "row_acc": 33.12,
+  "trace_acc": 7.41,
+  "by_family": {
+    "ss_Subset Sum": {
+      "n": 36,
+      "acc": 100.0,
+      "responsive": [
+        100.0,
+        36
+      ],
+      "correct_change": [
+        100.0,
+        36
+      ],
+      "parse": 100.0
+    },
+    "sp_Shortest Path": {
+      "n": 36,
+      "acc": 61.11,
+      "responsive": [
+        100.0,
+        36
+      ],
+      "correct_change": [
+        61.11,
+        36
+      ],
+      "parse": 100.0
+    },
+    "ed_Edit Distance": {
+      "n": 36,
+      "acc": 13.89,
+      "responsive": [
+        69.44,
+        36
+      ],
+      "correct_change": [
+        13.89,
+        36
+      ],
+      "parse": 100.0
+    }
+  },
+  "by_edit_type": {
+    "edge_weight": {
+      "n": 24,
+      "acc": 54.17
+    },
+    "substitute": {
+      "n": 24,
+      "acc": 16.67
+    },
+    "target_edit": {
+      "n": 24,
+      "acc": 100.0
+    },
+    "two_field": {
+      "n": 36,
+      "acc": 61.11
+    }
+  },
+  "seconds": 101.1
+}

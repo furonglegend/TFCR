@@ -1,0 +1,25 @@
+{
+  "artifact": "frozen initialization adapter L",
+  "path": "/raid/fr_codex_scaler_next_20261202/frontier_balance_v1/paired_order_v2/seed17_L/checkpoints/final",
+  "runtime_family": "scaler_frontier_balance_v1",
+  "design_version": 2,
+  "model_content_sha256": "1205a5e3be6e5338e052057a4af523fd47146e7509d1017323a468c2b13a3988",
+  "parent_run": {
+    "runtime_family": "scaler_operator_v2",
+    "model_content_sha256": "1205a5e3be6e5338e052057a4af523fd47146e7509d1017323a468c2b13a3988",
+    "note": "the parent identity carries the same model content hash, i.e. seed17_L continues the operator_v2 run rather than a fresh base model"
+  },
+  "per_step_accounting": "seed17_L/updates.json records loss, weight mass, forward example counts, prompt and response tokens and seconds for every optimizer step, so the token history of the init adapter is auditable",
+  "input_audit_path": "/raid/fr_codex_scaler_next_20261202/frontier_balance_v1/paired_order_v2/frozen_inputs",
+  "known_unknowns": [
+    "the exact source-problem list behind frozen_inputs was not enumerated in this workspace; the audit must read frozen_inputs on the server",
+    "whether the init adapter ever saw the three constructive families or their prompt template is not recorded in run_identity.json and must be tested empirically by the from-base control arm",
+    "the v1 paper trains every arm from this same adapter, so arm comparisons are internally controlled but not independent of the adapter history"
+  ],
+  "mitigation_in_tracealloc": [
+    "arm B0 trains from the unadapted Qwen2.5-7B-Instruct base under the same token budget, which isolates any adapter-history effect",
+    "audit_splits.py reports zero root overlap between every training pool and every evaluation bank, and flags 194 within-group duplicate prompts plus 2 cross-root Apples structure collisions for deduplication by content_hash in the new build"
+  ],
+  "generated": "2026-12-07",
+  "generator": "tracealloc/analysis/audit_splits.py plus manual reading of run_identity.json, committed_cursor.json and updates.json on the server"
+}

@@ -1,0 +1,82 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.78it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.87it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.93it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.05it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.98it/s]
+pool=data/pools/cors.jsonl records=1088 trainable=40370176
+epochs=5.337 budget_tokens=224843
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+step 5 loss 0.2101 elapsed 12s
+step 10 loss 0.4827 elapsed 23s
+step 15 loss 0.2820 elapsed 34s
+step 20 loss 0.2332 elapsed 46s
+step 25 loss 0.8306 elapsed 59s
+step 30 loss 0.0267 elapsed 72s
+step 35 loss 0.0366 elapsed 86s
+step 40 loss 0.6192 elapsed 100s
+step 45 loss 0.0828 elapsed 113s
+step 50 loss 0.1169 elapsed 127s
+step 55 loss 0.0983 elapsed 140s
+step 60 loss 0.0882 elapsed 158s
+step 65 loss 0.0404 elapsed 178s
+step 70 loss 0.1082 elapsed 197s
+step 75 loss 0.1122 elapsed 218s
+step 80 loss 0.0843 elapsed 236s
+step 85 loss 0.0854 elapsed 256s
+step 90 loss 0.0186 elapsed 277s
+step 95 loss 0.8122 elapsed 297s
+step 100 loss 0.0199 elapsed 318s
+step 105 loss 0.3814 elapsed 337s
+step 110 loss 0.0318 elapsed 360s
+step 115 loss 0.0969 elapsed 378s
+step 120 loss 0.0566 elapsed 398s
+step 125 loss 0.1428 elapsed 417s
+step 130 loss 0.0295 elapsed 437s
+step 135 loss 0.0168 elapsed 457s
+step 140 loss 0.1171 elapsed 477s
+step 145 loss 0.0260 elapsed 498s
+step 150 loss 0.0229 elapsed 519s
+step 155 loss 0.0203 elapsed 539s
+step 160 loss 0.0920 elapsed 560s
+step 165 loss 0.0291 elapsed 580s
+step 170 loss 0.0571 elapsed 600s
+step 175 loss 0.0245 elapsed 621s
+step 180 loss 0.0114 elapsed 640s
+step 185 loss 0.0444 elapsed 659s
+step 190 loss 0.0207 elapsed 679s
+step 195 loss 0.0380 elapsed 698s
+step 200 loss 0.0318 elapsed 718s
+step 205 loss 0.0068 elapsed 737s
+step 210 loss 0.0210 elapsed 756s
+step 215 loss 0.0334 elapsed 776s
+step 220 loss 0.0340 elapsed 797s
+step 225 loss 0.2500 elapsed 815s
+step 230 loss 0.0089 elapsed 836s
+step 235 loss 0.0315 elapsed 856s
+step 240 loss 0.0234 elapsed 876s
+step 245 loss 0.0509 elapsed 896s
+step 250 loss 0.0155 elapsed 915s
+step 255 loss 0.0583 elapsed 936s
+step 260 loss 0.0095 elapsed 957s
+step 265 loss 0.0020 elapsed 976s
+step 270 loss 0.0041 elapsed 995s
+step 275 loss 0.0290 elapsed 1017s
+step 280 loss 0.2003 elapsed 1038s
+step 285 loss 0.0061 elapsed 1057s
+step 290 loss 0.0283 elapsed 1076s
+step 295 loss 0.0516 elapsed 1095s
+step 300 loss 0.0349 elapsed 1116s
+step 305 loss 0.0831 elapsed 1137s
+step 310 loss 0.0114 elapsed 1158s
+step 315 loss 0.0525 elapsed 1178s
+step 320 loss 0.0106 elapsed 1198s
+step 325 loss 0.0961 elapsed 1217s
+step 330 loss 0.1682 elapsed 1239s
+step 335 loss 0.0290 elapsed 1258s
+step 340 loss 0.1588 elapsed 1278s
+step 345 loss 0.0352 elapsed 1297s
+step 350 loss 0.0580 elapsed 1318s
+step 355 loss 0.0229 elapsed 1337s
+step 360 loss 0.0799 elapsed 1358s
+step 365 loss 0.0024 elapsed 1379s
+step 370 loss 0.3456 elapsed 1398s
+step 375 loss 0.0853 elapsed 1418s
+step 380 loss 0.0169 elapsed 1438s
+saved /98/fr_orbit_x_v2/tracealloc_runs/trC_cur_s17 steps=384 seconds=1456

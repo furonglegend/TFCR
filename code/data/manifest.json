@@ -1,0 +1,56 @@
+{
+  "seed": 17,
+  "roots_per_family": 34,
+  "views": {
+    "symmetry": 3,
+    "counterfactual": 2,
+    "neutral": 1,
+    "compositional": 1
+  },
+  "families": [
+    "1399_B. Gifts Fixing",
+    "632_A. Grandma Laura and Apples",
+    "1234_B2. Social Network (hard version)",
+    "ss_Subset Sum",
+    "sp_Shortest Path",
+    "ed_Edit Distance"
+  ],
+  "stats": {
+    "dropped_duplicates": 137,
+    "train_records": 1495,
+    "train_by_view": {
+      "counterfactual": 359,
+      "symmetry": 525,
+      "neutral": 204,
+      "compositional": 203,
+      "canonical": 204
+    },
+    "train_by_family": {
+      "ss_Subset Sum": 229,
+      "1234_B2. Social Network (hard version)": 269,
+      "ed_Edit Distance": 199,
+      "1399_B. Gifts Fixing": 272,
+      "632_A. Grandma Laura and Apples": 269,
+      "sp_Shortest Path": 257
+    },
+    "dev_1399": 96,
+    "dev_632": 96,
+    "dev_1234": 96,
+    "dev_ss": 36,
+    "dev_sp": 36,
+    "dev_ed": 36,
+    "heldout_1399": 96,
+    "heldout_632": 96,
+    "heldout_1234": 96,
+    "heldout_ss": 36,
+    "heldout_sp": 36,
+    "heldout_ed": 36,
+    "dev_two_1399": 96,
+    "dev_two_632": 96,
+    "dev_two_1234": 96,
+    "dev_two_ss": 24,
+    "dev_two_sp": 24,
+    "dev_two_ed": 24
+  },
+  "v1_data": "E:\\pyproject\\rldata\\paper_cors_v1\\python\\data"
+}

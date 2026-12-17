@@ -1,0 +1,4 @@
+sc_canonical_b600_s17|canonical|17|600000
+sc_canonical_b2400_s17|canonical|17|2400000
+sc_cors_b600_s17|cors|17|600000
+sc_cors_b2400_s17|cors|17|2400000

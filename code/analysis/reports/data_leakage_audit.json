@@ -1,0 +1,1891 @@
+{
+  "groups": {
+    "train:cfonly_pool_s17.jsonl": {
+      "records": 612,
+      "distinct_roots": 102
+    },
+    "train:cors_pool_s17.jsonl": {
+      "records": 612,
+      "distinct_roots": 102
+    },
+    "train:n7_s17.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:n7_s23.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:n7_s29.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:nw7_s17.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:nw7_s23.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:nw7_s29.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:s7_s17.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:s7_s23.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:s7_s29.jsonl": {
+      "records": 714,
+      "distinct_roots": 102
+    },
+    "train:w6_s17.jsonl": {
+      "records": 612,
+      "distinct_roots": 102
+    },
+    "train:w6_s23.jsonl": {
+      "records": 612,
+      "distinct_roots": 102
+    },
+    "train:w6_s29.jsonl": {
+      "records": 612,
+      "distinct_roots": 102
+    },
+    "bank:cf_dev": {
+      "records": 288,
+      "distinct_roots": 144
+    },
+    "bank:cf_heldout": {
+      "records": 288,
+      "distinct_roots": 144
+    },
+    "bank:neutral_dev": {
+      "records": 192,
+      "distinct_roots": 96
+    },
+    "bank:cf2_dev": {
+      "records": 288,
+      "distinct_roots": 144
+    },
+    "bank:sizeood_cf": {
+      "records": 192,
+      "distinct_roots": 96
+    }
+  },
+  "train_bank_root_overlap": [],
+  "duplicate_prompts": [
+    {
+      "kind": "within_group",
+      "hash": "43b31436b2f0",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "13"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "6665c21e8b0d",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "34"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "76170c722766",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "35"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "7bbae2369582",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "35"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "5c31e5d4cbb6",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "36"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d283ad6c6ccd",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "37"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "5687a8a063ef",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "37"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "6d97696cb6c3",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "39"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "3c75147f0852",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "40"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "c48897d9e35c",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "41"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "c7db6bba037c",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "44"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "733ca7f12a85",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "45"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "58d05492250c",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "45"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "54c64f399997",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "46"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "933127ce3178",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "47"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "f71cbcceac04",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "47"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "2142aed36b56",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "e19ae7902ada",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "49"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "30e44b83de34",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "50"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "4528569e7a96",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "52"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "67917c6f2ae0",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "54"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0ac0899d9dc3",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "55"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "43d82131db1d",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "57"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "165e7feb8685",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "57"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "5acf361abcd4",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "58"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "de5420569c0c",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "59"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "2e87ad469687",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "60"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "7347a93cebb1",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "62"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d1325f19bbd4",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "63"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a61f82075b55",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "63"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "68ce49fe36a9",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "65"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "988f2570ae69",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "66"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "96ff19e6d2e5",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "96ff19e6d2e5",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "451f8d826316",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fa11615b8bb8",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "70"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fa11615b8bb8",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "70"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bee87aa3e47d",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "70"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "e2dd54c94666",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "72"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "4c8bb9309d49",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "72"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "c8fe31637d5c",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "73"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "db7183a71823",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:n7_s29.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:nw7_s29.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "da2b383185c1",
+      "group": "train:w6_s29.jsonl",
+      "roots": [
+        "75"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fc25ba120b4d",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "76"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "06745f38aeea",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 4
+    },
+    {
+      "kind": "within_group",
+      "hash": "06745f38aeea",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "f2a7221f55b4",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "78"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0d971e3a29f5",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "78"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d03e9f9729b7",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "79"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "d8bb11b478c4",
+      "group": "train:n7_s23.jsonl",
+      "roots": [
+        "79"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d8bb11b478c4",
+      "group": "train:nw7_s23.jsonl",
+      "roots": [
+        "79"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d8bb11b478c4",
+      "group": "train:w6_s23.jsonl",
+      "roots": [
+        "79"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "25e706780877",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "80"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "25e706780877",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "80"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "29bc7a8ac433",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "81"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "29bc7a8ac433",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "81"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "29bc7a8ac433",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "81"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "29bc7a8ac433",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "81"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bf0504c1a874",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "82"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "bf0504c1a874",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "82"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bf0504c1a874",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "82"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bf0504c1a874",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "82"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bf0504c1a874",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "82"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bf0504c1a874",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "82"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "75e70146abeb",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "a40e0d6186fe",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "84"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a40e0d6186fe",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "84"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "b0d241c301fc",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "86"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "67615fb382e3",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "87"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "962657bd3fcc",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "89"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "961f191775b8",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "90"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "780a74a9911a",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "90"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "85ac5f9f9d55",
+      "group": "train:n7_s23.jsonl",
+      "roots": [
+        "91"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "85ac5f9f9d55",
+      "group": "train:nw7_s23.jsonl",
+      "roots": [
+        "91"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "85ac5f9f9d55",
+      "group": "train:w6_s23.jsonl",
+      "roots": [
+        "91"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "dbae92c9f0c0",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "92"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "99429106ff52",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "93"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "4a46bea716c1",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "94"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "4a46bea716c1",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "94"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "4a46bea716c1",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "94"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "6c0d27632366",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "95"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "c23a9089af8a",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "96"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "4ff191307420",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "97"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "625f41840cc6",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "98"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "5e899b236ad5",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "99"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "a48b1fc25ba7",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "100"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "6cdea40a39e0",
+      "group": "train:cfonly_pool_s17.jsonl",
+      "roots": [
+        "101"
+      ],
+      "count": 3
+    },
+    {
+      "kind": "within_group",
+      "hash": "0a4dc2290fc2",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "40"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0a4dc2290fc2",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "40"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0a4dc2290fc2",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "40"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0a4dc2290fc2",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "40"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0a4dc2290fc2",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "40"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:n7_s29.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:nw7_s29.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "91d99ec42318",
+      "group": "train:w6_s29.jsonl",
+      "roots": [
+        "48"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "02114b59f773",
+      "group": "train:n7_s29.jsonl",
+      "roots": [
+        "59"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "02114b59f773",
+      "group": "train:nw7_s29.jsonl",
+      "roots": [
+        "59"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "02114b59f773",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "59"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "02114b59f773",
+      "group": "train:w6_s29.jsonl",
+      "roots": [
+        "59"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0bd19ed9c76c",
+      "group": "train:n7_s23.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0bd19ed9c76c",
+      "group": "train:nw7_s23.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0bd19ed9c76c",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0bd19ed9c76c",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0bd19ed9c76c",
+      "group": "train:w6_s23.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "9744ea2518b9",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "68"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "e6343ddec51c",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "e6343ddec51c",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "e6343ddec51c",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "e6343ddec51c",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fc895b85e18f",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "93"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fc895b85e18f",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "93"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fc895b85e18f",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "93"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fc895b85e18f",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "93"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "fc895b85e18f",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "93"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "deafa0a1885f",
+      "group": "train:cors_pool_s17.jsonl",
+      "roots": [
+        "97"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "deafa0a1885f",
+      "group": "train:n7_s17.jsonl",
+      "roots": [
+        "97"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "deafa0a1885f",
+      "group": "train:nw7_s17.jsonl",
+      "roots": [
+        "97"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "deafa0a1885f",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "97"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "deafa0a1885f",
+      "group": "train:w6_s17.jsonl",
+      "roots": [
+        "97"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "06349ffcecf2",
+      "group": "train:n7_s23.jsonl",
+      "roots": [
+        "36"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "06349ffcecf2",
+      "group": "train:nw7_s23.jsonl",
+      "roots": [
+        "36"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "06349ffcecf2",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "36"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "06349ffcecf2",
+      "group": "train:w6_s23.jsonl",
+      "roots": [
+        "36"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "24ed298e5303",
+      "group": "train:n7_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "24ed298e5303",
+      "group": "train:nw7_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "24ed298e5303",
+      "group": "train:s7_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "24ed298e5303",
+      "group": "train:w6_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "44c6403f21a3",
+      "group": "train:n7_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "44c6403f21a3",
+      "group": "train:nw7_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "44c6403f21a3",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "44c6403f21a3",
+      "group": "train:w6_s23.jsonl",
+      "roots": [
+        "83"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "611aff985e1e",
+      "group": "train:n7_s29.jsonl",
+      "roots": [
+        "53"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "611aff985e1e",
+      "group": "train:nw7_s29.jsonl",
+      "roots": [
+        "53"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "611aff985e1e",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "53"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "611aff985e1e",
+      "group": "train:w6_s29.jsonl",
+      "roots": [
+        "53"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a770933b928c",
+      "group": "train:n7_s29.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a770933b928c",
+      "group": "train:nw7_s29.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a770933b928c",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a770933b928c",
+      "group": "train:w6_s29.jsonl",
+      "roots": [
+        "77"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bbfdfd846797",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "86"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "04b9dc3336ac",
+      "group": "train:n7_s29.jsonl",
+      "roots": [
+        "92"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "04b9dc3336ac",
+      "group": "train:nw7_s29.jsonl",
+      "roots": [
+        "92"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "04b9dc3336ac",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "92"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "04b9dc3336ac",
+      "group": "train:w6_s29.jsonl",
+      "roots": [
+        "92"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "5e7d3be68950",
+      "group": "train:s7_s17.jsonl",
+      "roots": [
+        "7"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "aef947a78162",
+      "group": "train:s7_s29.jsonl",
+      "roots": [
+        "73"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "0d51531c8876",
+      "group": "bank:cf_dev",
+      "roots": [
+        "ec7ef9c533daab78dd91ab0e15080e15492c397608a1f7661acd568b9dc4565a"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "bb5b5a441a17",
+      "group": "bank:cf_dev",
+      "roots": [
+        "5397f9243045e9b8d67d2fdbdfa52cca5cebe8e336da65a223edfce57902cce0"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "c39b223cd912",
+      "group": "bank:cf_dev",
+      "roots": [
+        "dc8235c6b9e4a48f4f12d91f9dab62795bafe3ad252151a08afca70963a848e9"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "dc53d8f0c963",
+      "group": "bank:cf_dev",
+      "roots": [
+        "15ee75b4ea95a3dac5ce2521f402ada7c741a6bdf23992698527d66b082d53be"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "506f57483636",
+      "group": "bank:cf_dev",
+      "roots": [
+        "a9099f4ceb9bfc08f9b4c77f674d8cb901550c7afe1b3c6ff85e9cf68efae7e0"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "1f4747c1051f",
+      "group": "bank:cf_dev",
+      "roots": [
+        "9682ece260a402725819aa6db7016d3965d21b22ca6afe76697794354cddca34"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "02ef88d24d25",
+      "group": "bank:cf_dev",
+      "roots": [
+        "f7424bbbc76f5232ad0b399712df99bbcc5acccd8e319c4aefc9604c310a37d2"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a4d8140154b1",
+      "group": "bank:cf_dev",
+      "roots": [
+        "ba5c28f33ab3e3181939d0410d09e4b2adc73e5fb1e68df2c2a6069cce825066"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "8c132d149863",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "483a9aadb14b083d8329dfc5fcd7a70b8cf610bc4e3354b9ea7d42d813686b4d/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "73489fa86d57",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "c25136f0409709279064444deead055c27a61f0b0aa027c9761b66256c35c689/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "1ebe7d682914",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "051ef8c9cfa4d65d86e124dc16b7434d43898740e717a72f9182b77500ecdefd/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a9763d22d064",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "8471a9cb5d6f9f95a3a2c5bd0a8a7823fae28391cf20bf354bca9a87302222ab/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "95a8de5dfa16",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "76314fbf7b4ef17257441310d555c620a8f6139d3d0d11671631791d34b224da/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "c78038b0b7ed",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "6f22388a47a4ec4f1d1fe95dc44c98452e4e19ea46017dcf4432fadbf29204af/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "8fb4b08c88e3",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "9baa81ffc83a5d26dfcea11dc4f60c1de6869a287235b63db5d647934b14df0b/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "454b9613150f",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "d7422a1447ba3e38fb30a131b909a428eb46421068b73780dcc7c9e9e907962f/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "06b24858b8d5",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "725adb728102a23b1fa1b2443fa631ed35e144f3a34e38cf98b445b5b289caa6/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "46695e1534c3",
+      "group": "bank:cf_heldout",
+      "roots": [
+        "15ef32ba31d0a5fc79c57c801700c629c92a9d5f4e5e108514eaf2c08aa570df/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "472755a51b69",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "691e20593b14b74cc164a741add30605d20b043a27e06889e09c0feff3195580/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "14a7e4c066d8",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "c623aed4d347abb8f66f63036baee2fde994865af24927f382a8fe7278594675/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "31c91890be34",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "90118a9b1547ab9b0bde462dbfd46600002d25db0bccbc5b6520d376a6a46504/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "cf81dcd1abf6",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "3056f6696f4b3c3586626592b6dbb9b73a00fd525d27c7b10d0ace9d506ea947/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d3090091adf8",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "b43af0643c95252f6796aa6cd02c44f197fcdb73b2773483e7018c1fa9acf91e/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "6432ab67feff",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "718419543ee76fe4b9cada052f717d14f25a633df1f7506794385c5d10b7e50b/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "cc591fe4530f",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "540a939d3937f81267dd615cb2f9392c2c278663bb7bd3de2405f3b0027d479f/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "7e964127e1d3",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "6559c8cdfda032be6973dc325f233f6d404de1cc390b365fc7023969890f2c68/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "f0b26963b0ca",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "ba5c28f33ab3e3181939d0410d09e4b2adc73e5fb1e68df2c2a6069cce825066/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "4e1b738843c2",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "79a9630b45f941c621b2ecf187f89f33083dd9adf7e36e54fdfa41a84ac5d9d2/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "d81e6e4bc7ae",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "d6224b4750c531816ae6efe9f4491160f210bc1759a0b74a228c9a75c370c86f/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "ca6350d74a92",
+      "group": "bank:neutral_dev",
+      "roots": [
+        "41a9a6d32971ded557a5a160fea445914df2c71fa80e90ff32633bc7c7290947/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "a964bb4317fc",
+      "group": "bank:cf2_dev",
+      "roots": [
+        "d0dbbfead8c7a9689e54f135252ef1746b85baa5672e0c5b9ce8997f26413071/root"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "36c7c6a67fe6",
+      "group": "bank:sizeood_cf",
+      "roots": [
+        "ood/apple24/1"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "7b54e2159db8",
+      "group": "bank:sizeood_cf",
+      "roots": [
+        "ood/social24/12"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "ccb972d4d1c0",
+      "group": "bank:sizeood_cf",
+      "roots": [
+        "ood/social32/0"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "794b3142f5dc",
+      "group": "bank:sizeood_cf",
+      "roots": [
+        "ood/social32/1"
+      ],
+      "count": 2
+    },
+    {
+      "kind": "within_group",
+      "hash": "f247ed573f99",
+      "group": "bank:sizeood_cf",
+      "roots": [
+        "ood/social32/10"
+      ],
+      "count": 2
+    }
+  ],
+  "structure_collisions": [
+    {
+      "family": "632_A. Grandma Laura and Apples",
+      "signature_len": 2,
+      "roots": [
+        "5397f9243045e9b8d67d2fdbdfa52cca5cebe8e336da65a223edfce57902cce0",
+        "a1bdc9df602a9d5415593dbc038daaca011bc0b803db33c64cef575d626000ba"
+      ],
+      "where": [
+        [
+          "bank:cf_dev",
+          "5397f9243045e9b8d67d2fdbdfa52cca5cebe8e336da65a223edfce57902cce0"
+        ],
+        [
+          "bank:cf_dev",
+          "5397f9243045e9b8d67d2fdbdfa52cca5cebe8e336da65a223edfce57902cce0"
+        ],
+        [
+          "bank:cf_dev",
+          "a1bdc9df602a9d5415593dbc038daaca011bc0b803db33c64cef575d626000ba"
+        ],
+        [
+          "bank:cf_dev",
+          "a1bdc9df602a9d5415593dbc038daaca011bc0b803db33c64cef575d626000ba"
+        ],
+        [
+          "bank:cf2_dev",
+          "5397f9243045e9b8d67d2fdbdfa52cca5cebe8e336da65a223edfce57902cce0/root"
+        ],
+        [
+          "bank:cf2_dev",
+          "5397f9243045e9b8d67d2fdbdfa52cca5cebe8e336da65a223edfce57902cce0/root"
+        ]
+      ]
+    },
+    {
+      "family": "632_A. Grandma Laura and Apples",
+      "signature_len": 2,
+      "roots": [
+        "71a7fe170997138fd48222f873f5b6ea5f1b824307943d5a401b3a2ff39bfc7d",
+        "f57f708d42281f01ec535ee362c0eb9c8d2f816ea206fa25b6e237312ff4e4c8"
+      ],
+      "where": [
+        [
+          "bank:cf_heldout",
+          "f57f708d42281f01ec535ee362c0eb9c8d2f816ea206fa25b6e237312ff4e4c8/root"
+        ],
+        [
+          "bank:cf_heldout",
+          "f57f708d42281f01ec535ee362c0eb9c8d2f816ea206fa25b6e237312ff4e4c8/root"
+        ],
+        [
+          "bank:cf_heldout",
+          "71a7fe170997138fd48222f873f5b6ea5f1b824307943d5a401b3a2ff39bfc7d/root"
+        ],
+        [
+          "bank:cf_heldout",
+          "71a7fe170997138fd48222f873f5b6ea5f1b824307943d5a401b3a2ff39bfc7d/root"
+        ]
+      ]
+    }
+  ]
+}

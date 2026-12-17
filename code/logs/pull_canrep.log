@@ -1,0 +1,51 @@
+[15:25] iteration 1 remote json 0
+[15:30] iteration 2 remote json 0
+[15:35] iteration 3 remote json 0
+[15:40] iteration 4 remote json 0
+[15:45] iteration 5 remote json 0
+[15:50] iteration 6 remote json 0
+[15:55] iteration 7 remote json 3
+  pulled sc_sc_canrep_b1200_s17_dev.json
+  pulled sc_sc_canrep_b1200_s23_dev.json
+  pulled sc_sc_canrep_b1200_s29_dev.json
+[16:00] iteration 8 remote json 3
+[16:05] iteration 9 remote json 6
+  pulled sc_sc_canrep_b1200_s17_ho.json
+  pulled sc_sc_canrep_b1200_s23_ho.json
+  pulled sc_sc_canrep_b1200_s29_ho.json
+[16:10] iteration 10 remote json 12
+  pulled sc_sc_canrep_b1200_s17_nat.json
+  pulled sc_sc_canrep_b1200_s17_new.json
+  pulled sc_sc_canrep_b1200_s23_nat.json
+  pulled sc_sc_canrep_b1200_s23_new.json
+  pulled sc_sc_canrep_b1200_s29_nat.json
+  pulled sc_sc_canrep_b1200_s29_new.json
+[16:15] iteration 11 remote json 12
+[16:20] iteration 12 remote json 12
+[16:26] iteration 13 remote json 12
+[16:31] iteration 14 remote json 12
+[16:37] iteration 15 remote json 12
+[16:42] iteration 16 remote json 12
+[16:47] iteration 17 remote json 12
+[16:52] iteration 18 remote json 12
+[16:57] iteration 19 remote json 12
+[17:02] iteration 20 remote json 12
+[17:07] iteration 21 remote json 13
+  pulled sc_sc_canrep_b2400_s17_dev.json
+[17:12] iteration 22 remote json 15
+  pulled sc_sc_canrep_b2400_s23_dev.json
+  pulled sc_sc_canrep_b2400_s29_dev.json
+[17:18] iteration 23 remote json 16
+  pulled sc_sc_canrep_b2400_s17_ho.json
+[17:23] iteration 24 remote json 19
+  pulled sc_sc_canrep_b2400_s17_nat.json
+  pulled sc_sc_canrep_b2400_s23_ho.json
+  pulled sc_sc_canrep_b2400_s29_ho.json
+[17:28] iteration 25 remote json 24
+  pulled sc_sc_canrep_b2400_s17_new.json
+  pulled sc_sc_canrep_b2400_s23_nat.json
+  pulled sc_sc_canrep_b2400_s23_new.json
+  pulled sc_sc_canrep_b2400_s29_nat.json
+  pulled sc_sc_canrep_b2400_s29_new.json
+[17:28] all 24 cells local
+6

@@ -1,0 +1,9 @@
+[17:40] gpu5 train sc_canonical_b600_s23
+[18:19] gpu5 done sc_canonical_b600_s23
+[18:19] gpu5 train sc_canonical_b2400_s23
+[19:35] gpu5 done sc_canonical_b2400_s23
+[19:35] gpu5 train sc_cors_b600_s23
+[20:14] gpu5 done sc_cors_b600_s23
+[20:14] gpu5 train sc_cors_b2400_s23
+[21:28] gpu5 done sc_cors_b2400_s23
+[21:28] CHAIN_DONE gpu5

@@ -1,0 +1,69 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.81it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.92it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.98it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.12it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.04it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 36,
+  "tag": "trW_cf_s17_natnew",
+  "bank": "data/banks/nat_new.jsonl",
+  "accuracy": 36.11,
+  "parse_rate": 100.0,
+  "responsive": [
+    63.89,
+    36
+  ],
+  "correct_change": [
+    0.0,
+    36
+  ],
+  "truncated": 0.0,
+  "row_acc": 39.41,
+  "trace_acc": 11.11,
+  "by_family": {
+    "ss_Subset Sum": {
+      "n": 12,
+      "acc": 33.33,
+      "responsive": [
+        66.67,
+        12
+      ],
+      "correct_change": [
+        0.0,
+        12
+      ],
+      "parse": 100.0
+    },
+    "sp_Shortest Path": {
+      "n": 12,
+      "acc": 58.33,
+      "responsive": [
+        41.67,
+        12
+      ],
+      "correct_change": [
+        0.0,
+        12
+      ],
+      "parse": 100.0
+    },
+    "ed_Edit Distance": {
+      "n": 12,
+      "acc": 16.67,
+      "responsive": [
+        83.33,
+        12
+      ],
+      "correct_change": [
+        0.0,
+        12
+      ],
+      "parse": 100.0
+    }
+  },
+  "by_edit_type": {
+    "identity": {
+      "n": 36,
+      "acc": 36.11
+    }
+  },
+  "seconds": 37.3
+}

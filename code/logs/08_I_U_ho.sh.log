@@ -1,0 +1,81 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.79it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.87it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.93it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.03it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.97it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "n": 288,
+  "tag": "gI_U_ho",
+  "bank": "data/banks/heldout_legacy.jsonl",
+  "accuracy": 34.72,
+  "parse_rate": 91.32,
+  "responsive": [
+    89.93,
+    288
+  ],
+  "correct_change": [
+    34.72,
+    288
+  ],
+  "truncated": 16.67,
+  "row_acc": 63.11,
+  "trace_acc": 24.71,
+  "by_family": {
+    "1399_B. Gifts Fixing": {
+      "n": 96,
+      "acc": 52.08,
+      "responsive": [
+        95.83,
+        96
+      ],
+      "correct_change": [
+        52.08,
+        96
+      ],
+      "parse": 100.0
+    },
+    "632_A. Grandma Laura and Apples": {
+      "n": 96,
+      "acc": 8.33,
+      "responsive": [
+        100.0,
+        96
+      ],
+      "correct_change": [
+        8.33,
+        96
+      ],
+      "parse": 100.0
+    },
+    "1234_B2. Social Network (hard version)": {
+      "n": 96,
+      "acc": 43.75,
+      "responsive": [
+        73.96,
+        96
+      ],
+      "correct_change": [
+        43.75,
+        96
+      ],
+      "parse": 73.96
+    }
+  },
+  "by_edit_type": {
+    "buyer_flip": {
+      "n": 96,
+      "acc": 8.33
+    },
+    "capacity_edit": {
+      "n": 47,
+      "acc": 44.68
+    },
+    "id_edit": {
+      "n": 49,
+      "acc": 42.86
+    },
+    "value_edit": {
+      "n": 96,
+      "acc": 52.08
+    }
+  },
+  "seconds": 618.9
+}

@@ -1,0 +1,10 @@
+{
+  "steps": 710,
+  "micro": 5680,
+  "seconds": 2849.8366527557373,
+  "code_root": "/97/fr/tracealloc",
+  "adapter_out": "/98/fr_orbit_x_v2/tracealloc_runs/sc_cors_b2400_s29",
+  "epochs": 10.674097736308513,
+  "budget_tokens": 224843,
+  "tokens_seen": 2400018
+}

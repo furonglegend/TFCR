@@ -1,0 +1,10 @@
+{
+  "steps": 378,
+  "micro": 3031,
+  "seconds": 1459.1444110870361,
+  "code_root": "/97/fr/tracealloc",
+  "adapter_out": "/98/fr_orbit_x_v2/tracealloc_runs/trW_canonical_s17",
+  "epochs": 29.884198729921554,
+  "budget_tokens": 40155,
+  "tokens_seen": 1200333
+}
